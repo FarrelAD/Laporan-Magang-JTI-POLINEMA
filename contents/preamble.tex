@@ -1,0 +1,65 @@
+% !TEX root = ../main.tex
+\documentclass[12pt,a4paper]{article}
+
+
+% Packages
+\usepackage[indonesian]{babel}
+\usepackage{enumerate}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{setspace}
+\usepackage{csquotes}
+\usepackage{longtable}
+\usepackage{indentfirst}
+\usepackage{float}
+\usepackage{titlesec}
+\usepackage{tocloft}
+\usepackage{chngcntr}
+\usepackage{mathptmx}
+\usepackage[hidelinks]{hyperref}
+\usepackage[
+    backend=biber,
+    style=apa,
+    sorting=nyt
+]{biblatex}
+\DeclareLanguageMapping{indonesian}{english-apa}
+\addbibresource{references.bib}
+
+% Page setup
+\geometry{
+    top=3cm,
+    bottom=3cm,
+    left=4cm,
+    right=3cm
+}
+
+% Custom section formatting
+\titleformat{\section}[display]
+  {\normalfont\large\bfseries\centering}
+  {\MakeUppercase{BAB \thesection}}
+  {1ex}
+  {\MakeUppercase}
+
+\renewcommand{\thesection}{\Roman{section}}
+\renewcommand{\thesubsection}{\arabic{section}.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\arabic{section}.\arabic{subsection}.\arabic{subsubsection}}
+
+% ToC/LoF/LoT configuration
+\addto\captionsindonesian{
+  \renewcommand{\contentsname}{DAFTAR ISI}
+  \renewcommand{\listfigurename}{DAFTAR GAMBAR}
+  \renewcommand{\listtablename}{DAFTAR TABEL}
+}
+
+\renewcommand{\cfttoctitlefont}{\hfill\large\bfseries}
+\renewcommand{\cftaftertoctitle}{\hfill}
+\renewcommand{\cftloftitlefont}{\hfill\large\bfseries}
+\renewcommand{\cftafterloftitle}{\hfill}
+\renewcommand{\cftlottitlefont}{\hfill\large\bfseries}
+\renewcommand{\cftafterlottitle}{\hfill}
+
+% Figure and Table numbering by section
+\counterwithin{figure}{section}
+\counterwithin{table}{section}
+\renewcommand{\thefigure}{\arabic{section}.\arabic{figure}}
+\renewcommand{\thetable}{\arabic{section}.\arabic{table}}

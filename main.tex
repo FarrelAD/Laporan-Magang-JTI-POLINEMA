@@ -1,0 +1,48 @@
+\input{contents/preamble}
+
+\begin{document}
+
+% Front Matter
+\input{contents/frontmatter/cover}
+\input{contents/frontmatter/pengesahan}
+\input{contents/frontmatter/abstrak}
+\input{contents/frontmatter/kata-pengantar}
+
+% Tables of Content/Figures/Tables
+\newpage
+\tableofcontents
+\addcontentsline{toc}{section}{DAFTAR ISI}
+\newpage
+\listoftables
+\addcontentsline{toc}{section}{DAFTAR TABEL}
+\newpage
+\listoffigures
+\addcontentsline{toc}{section}{DAFTAR GAMBAR}
+
+\newpage
+\begin{center}
+    \textbf{DAFTAR LAMPIRAN}
+\end{center}
+\addcontentsline{toc}{section}{DAFTAR LAMPIRAN}
+
+% Main Chapters
+\pagenumbering{arabic}
+\input{contents/chapters/01-pendahuluan}
+\input{contents/chapters/02-kajian-teoritis}
+\input{contents/chapters/03-aktivitas}
+\input{contents/chapters/04-rekomendasi}
+\input{contents/chapters/05-tugas-khusus}
+\input{contents/chapters/06-penutup}
+
+% References
+\newpage
+\begin{center}
+    \textbf{DAFTAR PUSTAKA}
+\end{center}
+\addcontentsline{toc}{section}{DAFTAR PUSTAKA}
+
+\vspace{1em}
+\nocite{*}
+\printbibliography[heading=none]
+
+\end{document}
