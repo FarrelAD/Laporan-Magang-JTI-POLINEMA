@@ -1,6 +1,6 @@
 # 📄 Laporan Magang JTI POLINEMA
 
-![Build Status](https://github.com/USER_NAME/REPO_NAME/actions/workflows/compile-latex.yml/badge.svg)
+![Build Status](https://github.com/FarrelAD/Laporan-Magang-JTI-POLINEMA/actions/workflows/compile-latex.yml/badge.svg)
 
 Template LaTeX untuk Laporan Magang Industri Jurusan Teknologi Informasi Politeknik Negeri Malang. Dirancang agar mudah diedit dan dibagikan.
 
